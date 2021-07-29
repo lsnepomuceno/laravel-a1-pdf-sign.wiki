@@ -34,7 +34,7 @@ class ExampleController() {
             // TODO necessary
         }
 
-        // Returning signed resource from upload
+        // It is possible to pass a file directly through the upload
         try {
             $pdf = new SignaturePdf($request->file('PDFfile'), $cert, SignaturePdf::MODE_RESOURCE) // Resource mode is default
             $resource = $pdf->signature();
