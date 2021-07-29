@@ -25,7 +25,7 @@ class ExampleController() {
 ![Signed File](https://user-images.githubusercontent.com/14093492/121451955-f2184c00-c974-11eb-90af-257fc814784f.png)
 
 # For Brazilian users
-#### Is possible to validate the subscription through the federal government's ITI service.
+#### Is possible to validate the signature through the government's ITI service.
 #### Just access the address [https://verificador.iti.gov.br/](https://verificador.iti.gov.br/)
 #### The expected result will be as shown below.
 ![icp-brasil-validation](https://user-images.githubusercontent.com/14093492/127506911-598042e0-91ee-4dc2-b487-e6aa01937d81.png)
