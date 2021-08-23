@@ -163,3 +163,20 @@ public function setImage(
 ![demonstration seal](https://user-images.githubusercontent.com/14093492/128951118-05e5eb6c-1dec-4d05-b6ab-059fdce30934.png)
 
 #### 3.3 - In some cases you may need to create your own signature seal, check the implementation of the [SealImage::fromCert](https://github.com/lsnepomuceno/laravel-a1-pdf-sign/blame/679eb2d52b7058bb9a2b1e68ed2ab7a0df6e0673/src/SealImage.php#L59) method for details.
+
+#### 3.4 - Extras
+```PHP
+<?php
+[...]
+try {
+    $pdf = new SignaturePdf('path/to/pdf/file.pdf', $cert)
+    $resource = $pdf->setImage($imagePath) // Defines an image in place of the document's signature.
+                    ->setFileName('new-file-name.pdf') // Use the "setFileName" method if you want to modify the name of the file that will be returned.
+                    ->setHasSignedSuffix(false) // By default the suffix "_signed" will be included at the end of the filename, if you don't want this behavior, just set the value "false" in the "setHasSignedSuffix" method.
+                    ->signature();
+    // TODO necessary
+} catch (\Throwable $th) {
+   // TODO necessary
+}
+[...]
+```
