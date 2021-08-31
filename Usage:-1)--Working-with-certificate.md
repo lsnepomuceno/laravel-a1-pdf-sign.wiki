@@ -8,7 +8,8 @@ class ExampleController() {
     public function dummyFunction(){
         try {
             $cert = new ManageCert;
-            $cert->fromPfx('path/to/certificate.pfx', 'password');
+            $cert->setPreservePfx() // If you need to preserve the PFX certificate file
+                 ->fromPfx('path/to/certificate.pfx', 'password');
             dd($cert->getCert());
         } catch (\Throwable $th) {
             // TODO necessary
