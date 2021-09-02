@@ -172,6 +172,12 @@ try {
     $pdf = new SignaturePdf('path/to/pdf/file.pdf', $cert)
     $resource = $pdf->setImage($imagePath) // Defines an image in place of the document's signature.
                     ->setFileName('new-file-name.pdf') // Use the "setFileName" method if you want to modify the name of the file that will be returned.
+                    ->setInfo( // Defines extra information for the digital signature.
+                         $name,
+                         $location,
+                         $reason,
+                         $contactInfo 
+                    )
                     ->setHasSignedSuffix(false) // By default the suffix "_signed" will be included at the end of the filename, if you don't want this behavior, just set the value "false" in the "setHasSignedSuffix" method.
                     ->signature();
     // TODO necessary
