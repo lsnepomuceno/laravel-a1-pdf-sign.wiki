@@ -91,7 +91,9 @@ use LSNepomuceno\LaravelA1PdfSign\ManageCert;
 class CertificateModel() {
     public function parse(): ?ManageCert {
         try {
-	    return decryptCertData($this->hash, $this->certificate, $this->password);
+            // IMPORTANT
+            // Set true if you only use the "encryptBase64BlobString" method
+	    return decryptCertData($this->hash, $this->certificate, $this->password, true); 
         } catch (\Throwable $th) {
             // TODO necessary
         }
