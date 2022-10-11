@@ -1,3 +1,6 @@
+# The wiki is deprecated, if you want to view the documentation of the latest version of the package, use the official documentation.
+[Official Docs](https://laravel-a1-pdf-sign.netlify.app/)
+
 # Welcome to the lsnepomuceno/laravel-a1-pdf-sign wiki!
 ### Use this documentation for feature implementation.
 
